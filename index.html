@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestão Empreendedora Escolar</title>
+
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Gestão Empreendedora Escolar</h1>
+        <p>Sistema de organização dos projetos de empreendedorismo</p>
+    </header>
+
+    <main>
+
+        <section class="card">
+
+            <h2>Cadastrar Projeto</h2>
+
+            <label for="turma">Turma</label>
+            <input
+                type="text"
+                id="turma"
+                placeholder="Ex.: 8º Ano A"
+            >
+
+            <label for="projeto">Nome do projeto</label>
+            <input
+                type="text"
+                id="projeto"
+                placeholder="Ex.: Doces Artesanais"
+            >
+
+            <label for="responsavel">Professor ou responsável</label>
+            <input
+                type="text"
+                id="responsavel"
+                placeholder="Nome do responsável"
+            >
+
+            <button onclick="cadastrarProjeto()">
+                Salvar Projeto
+            </button>
+
+        </section>
+
+
+        <section class="card">
+
+            <h2>Projetos cadastrados</h2>
+
+            <div id="listaProjetos">
+                Nenhum projeto cadastrado.
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Sistema desenvolvido para organização dos projetos escolares.</p>
+    </footer>
+
+    <script src="sistema.js"></script>
+
+</body>
+
+</html>
